@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}</style></head><body>
+<title>Himanshu Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&family=DM+Mono&display=swap">
+<style>
+/* Layout: editing-suite timeline as hero, then services, work slots, brief, contact */
+:root{--bg:#eef0f6;--panel:#fff;--fg:#161a2b;--muted:#555c75;--line:#d3d7e5;--accent:#3b36d9;--on:#fff;--v:#8fd8ff;--m:#ffc857;--g:#ff9ec4;--ink:#161a2b;
+--display:"Bricolage Grotesque",system-ui,sans-serif;--body:"DM Sans",system-ui,sans-serif;--mono:"DM Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10121d;--panel:#191c2c;--fg:#eef0fa;--muted:#a4aac4;--line:#2d3248;--accent:#a5a1ff;--on:#12132a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10121d;--panel:#191c2c;--fg:#eef0fa;--muted:#a4aac4;--line:#2d3248;--accent:#a5a1ff;--on:#12132a;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:960px;margin:0 auto;padding-block:20px 48px}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.6rem,8.5vw,5.4rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;margin-bottom:22px}
+h3{font-size:1.35rem}p{margin:0}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center}
+nav b{font:800 1.2rem var(--display)}nav div{display:flex;gap:18px}
+a{color:inherit}nav a{text-decoration:none;font-weight:500}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header{padding-block:64px 36px;display:grid;gap:22px}
+.lead{max-width:52ch;color:var(--muted);font-size:1.15rem}
+.btn{display:inline-block;background:var(--accent);color:var(--on);border:0;border-radius:6px;padding:12px 22px;font:700 1rem var(--body);text-decoration:none;cursor:pointer;justify-self:start}
+.tl{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;font:.75rem var(--mono)}
+.row{display:grid;grid-template-columns:30px 1fr;gap:10px;margin-top:7px;align-items:center}
+.lane{position:relative;height:38px;background:var(--bg);border-radius:4px}
+.clip{position:absolute;top:0;bottom:0;border-radius:4px;color:var(--ink);padding:0 9px;line-height:38px;white-space:nowrap;overflow:hidden;text-decoration:none}
+.ruler{display:flex;justify-content:space-between;margin-left:40px;color:var(--muted)}
+.tracks{position:relative}
+.head{position:absolute;top:0;bottom:-4px;width:2px;background:var(--accent);left:calc(40px + (100% - 40px)*.62);animation:play 2.4s ease-out;pointer-events:none}
+@keyframes play{from{left:40px}}
+@media (prefers-reduced-motion:reduce){.head{animation:none}html{scroll-behavior:auto}}
+section{padding-block:48px 0;scroll-margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.svc{border-top:8px solid var(--c);padding-top:16px}.svc p{color:var(--muted);margin-top:8px}
+.svc ul{padding-left:18px;margin:12px 0 0}
+figure{margin:0;min-width:0}figcaption{margin-top:12px}figcaption h3{font-size:1.1rem}figcaption p{color:var(--muted);font-size:.95rem}
+.vids{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:16px;align-items:start}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:8px}.reel video{aspect-ratio:9/16}
+.posters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}.posters img{display:block;width:100%;height:auto;border-radius:8px}
+ol{padding:0;margin:0;list-style:none;counter-reset:s;border-top:1px solid var(--line)}
+ol li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);padding:16px 0;border-bottom:1px solid var(--line)}
+ol li::before{content:counter(s);font:800 1.5rem var(--display);color:var(--accent)}
+.contact{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:32px 22px;margin-top:56px;display:grid;gap:14px}
+.mail{font:1.05rem var(--mono);overflow-wrap:anywhere;user-select:all}
+footer{margin-top:28px;color:var(--muted);font-size:.9rem}
+@media (max-width:680px){.grid,.vids,.posters{grid-template-columns:minmax(0,1fr)}.reel{width:100%;max-width:320px;justify-self:center}header{padding-block:40px 28px}}
+</style>
+<div class="wrap">
+<nav><b>Himanshu</b><div><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></div></nav>
+<header>
+<h1>I edit, animate and design.</h1>
+<p class="lead">I'm Himanshu, a freelancer working in video editing, motion graphics and graphic design. Bring me your footage, your idea or your brand.</p>
+<a class="btn" href="#contact">Start a project</a>
+</header>
+<div class="tl" aria-label="Timeline showing three services">
+<div class="ruler"><span>00:00</span><span>00:15</span><span>00:30</span></div>
+<div class="tracks">
+<div class="row"><span>V3</span><div class="lane"><a class="clip" href="#services" style="left:34%;width:46%;background:var(--m)">Motion graphics</a></div></div>
+<div class="row"><span>V2</span><div class="lane"><a class="clip" href="#services" style="left:12%;width:44%;background:var(--g)">Graphic design</a></div></div>
+<div class="row"><span>V1</span><div class="lane"><a class="clip" href="#services" style="left:0;width:94%;background:var(--v)">Video editing</a></div></div>
+<div class="head"></div>
+</div></div>
+<section id="services"><h2>What I do</h2><div class="grid">
+<div class="svc" style="--c:var(--v)"><h3>Video editing</h3><p>Raw footage cut into a clear, well-paced story.</p><ul><li>Reels and Shorts</li><li>YouTube videos</li><li>Promos and ads</li></ul></div>
+<div class="svc" style="--c:var(--m)"><h3>Motion graphics</h3><p>Movement that explains your message and holds attention.</p><ul><li>Logo animations</li><li>Titles and lower thirds</li><li>Explainer animations</li></ul></div>
+<div class="svc" style="--c:var(--g)"><h3>Graphic design</h3><p>Visuals that make your brand easy to recognise.</p><ul><li>Thumbnails</li><li>Social media posts</li><li>Posters and logos</li></ul></div>
+</div></section>
+<section id="work"><h2>Selected work</h2>
+<div class="vids">
+<figure><video controls playsinline preload="metadata" poster="media/ad.jpg" src="media/ad.mp4"></video><figcaption><h3>AgentCloud ad</h3><p>16:9 motion graphics ad, 35 seconds.</p></figcaption></figure>
+<figure class="reel"><video controls playsinline preload="metadata" poster="media/reel.jpg" src="media/reel.mp4"></video><figcaption><h3>Lower back pain reel</h3><p>Vertical edit of podcast footage with captions and animated explainers.</p></figcaption></figure>
+</div>
+<div class="posters">
+<figure><img src="media/athlete.png" alt="Red poster reading Build Your Power with a flexing athlete silhouette"><figcaption><h3>Build Your Power</h3><p>Poster for Iron Hour, a concept project.</p></figcaption></figure>
+<figure><img src="media/iron.png" alt="Dark poster for Iron Hour with a lime barbell"><figcaption><h3>Iron Hour</h3><p>Gym poster for a fictional brand.</p></figcaption></figure>
+</div></section>
+<section><h2>How to start</h2><ol>
+<li><div><h3>Send your brief</h3><p>Tell me what you need, where it will be used and your deadline.</p></div></li>
+<li><div><h3>Agree on scope</h3><p>We settle the price, timeline and number of revisions before work begins.</p></div></li>
+<li><div><h3>Review and receive</h3><p>You check a draft, share changes and get the final files.</p></div></li>
+</ol></section>
+<section id="contact" class="contact"><h2 style="margin:0">Have a project in mind?</h2>
+<p>Send me a short description and any references you like.</p>
+<p class="mail" id="num">+91 99921 76933</p>
+<button class="btn" type="button" id="copy">Copy number</button>
+</section>
+<footer>Himanshu · Freelance video editor, motion and graphic designer</footer>
+</div>
+<script>
+document.getElementById('copy').onclick=function(){var b=this,n=document.getElementById('num');
+function sel(){getSelection().selectAllChildren(n);b.textContent='Number selected'}
+try{navigator.clipboard.writeText(n.textContent).then(function(){b.textContent='Copied'},sel)}catch(e){sel()}};
+</script>
+</body></html>
